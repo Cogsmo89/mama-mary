@@ -1,0 +1,83 @@
+{
+  "intro": "Filipinos call her Mama Mary — not Mother, not Madonna, but Mama, the most intimate of titles. She is the heart of Filipino Catholicism, woven through fiestas, ancestral homes, jeepney dashboards, and the rosary tucked into a grandmother's apron. Her shrines dot every island; her name is on every storm-tossed lip.",
+  "shrines": [
+    {
+      "slug": "manaoag",
+      "title": "Our Lady of Manaoag",
+      "location": "Pangasinan, Luzon",
+      "year": "Image enshrined 1610",
+      "story": "The image of Apo Baket (Lady Grandmother) was brought from Spain by the Dominican friar Juan de San Jacinto. Tradition tells that Mary appeared to a native man on a hilltop calling him by name; the place was named Manaoag, from manaoag — 'she calls.' The shrine has survived multiple fires that consumed everything around it but spared the wooden image. Crowned canonically by permission of Pope Pius XI in 1926.",
+      "feast": "Third Wednesday of October (also continuous Wednesday novenas)"
+    },
+    {
+      "slug": "penafrancia",
+      "title": "Our Lady of Peñafrancia (Ina ng Bicol)",
+      "location": "Naga City, Camarines Sur, Bicol",
+      "year": "Devotion since 1710",
+      "story": "Brought to Bicol by Miguel Robles de Covarrubias, a young Spanish-Filipino seminarian who in 1710 made a vow to Our Lady of Peñafrancia (a Spanish image from the Sierra de Francia, Salamanca) that he would propagate her devotion if she healed him. Cured, he kept his promise. The Translación procession down the Naga River — with thousands of voyadores carrying the image on their shoulders — is one of the largest Marian processions in Asia.",
+      "feast": "Third Sunday of September"
+    },
+    {
+      "slug": "antipolo",
+      "title": "Our Lady of Peace and Good Voyage (Nuestra Señora de la Paz y Buen Viaje)",
+      "location": "Antipolo, Rizal",
+      "year": "Brought from Mexico in 1626",
+      "story": "Carved from dark moroccan wood (some scholars say a Mexican variant), this image traveled six times safely across the Pacific aboard the Manila Galleons (1626 onward), giving rise to her title Buen Viaje — Good Voyage. She is the patroness of overseas Filipino workers, sailors, and pilgrims, and the first Marian image canonically crowned in the Philippines (Pope Pius XII, 1926). Pope Francis raised the Antipolo Cathedral to an International Shrine in 2022 — the first in the Philippines.",
+      "feast": "May 1 (also 'Alay Lakad' all-night walk from Manila each May)"
+    },
+    {
+      "slug": "piat",
+      "title": "Our Lady of Piat",
+      "location": "Piat, Cagayan Valley",
+      "year": "Image arrived 1604",
+      "story": "Brought by Dominican missionaries from Macau in 1604, this dark-complexioned image of the Virgin holding the Child Jesus drew the formerly headhunting Itawes and Ibanag tribes to the faith. After a great drought ended at her enthronement, she was named Yena ti Cagayan — 'Mother of Cagayan.' Crowned canonically in 1954.",
+      "feast": "July 2 (Visitation)"
+    },
+    {
+      "slug": "la-naval",
+      "title": "La Naval de Manila",
+      "location": "Santo Domingo Church, Quezon City",
+      "year": "Image carved 1593",
+      "story": "Carved from ivory in 1593 by a Chinese artisan in Manila, this image of Our Lady of the Most Holy Rosary was credited with five Filipino-Spanish naval victories over the much larger Dutch Protestant fleets in the Battles of La Naval (1646). The Real Audiencia of Manila, after canonical investigation in 1652, declared the victories miraculous — making this the first miracle officially declared in the Philippines. Crowned canonically in 1907; declared National Cultural Treasure.",
+      "feast": "Second Sunday of October"
+    },
+    {
+      "slug": "birhen-sa-regla",
+      "title": "Birhen sa Regla (Our Lady of the Rule)",
+      "location": "Lapu-Lapu City, Cebu",
+      "year": "Image enshrined 1735",
+      "story": "Brought by the Augustinian Recollects from Spain, the dark-complexioned image of Mary holding the Child Jesus was venerated by the people of Mactan since the 18th century. Patroness of Lapu-Lapu City and revered for protection from storms, illness, and the maritime trades.",
+      "feast": "November 21 (Presentation)"
+    },
+    {
+      "slug": "guadalupe-de-cebu",
+      "title": "Our Lady of Guadalupe de Cebu",
+      "location": "Cebu City",
+      "year": "Image enshrined 1601",
+      "story": "Distinct from the Mexican Guadalupe, the Cebuano devotion centers on a Spanish image of Our Lady of Guadalupe of Extremadura, brought by Augustinian friars in 1601. The first Marian shrine in the Visayas, atop a hill in Guadalupe district, where local women prayed for husbands and sons fishing far in the Pacific.",
+      "feast": "September 8 (Nativity of Mary)"
+    }
+  ],
+  "traditions": [
+    {
+      "name": "Flores de Mayo",
+      "description": "The 'Flowers of May' — for the entire month, children gather flowers and bring them in evening processions to lay at Mary's feet, while the rosary is prayed and Marian hymns are sung. Begun in the 19th century in San Pedro Makati and spread island-wide, it remains the longest sustained Marian devotion of the Filipino people."
+    },
+    {
+      "name": "Santacruzan",
+      "description": "The pageant procession that closes Flores de Mayo, recalling St. Helena's discovery of the True Cross. A line of beautiful young women in elaborate gowns walk under arches of flowers, each representing a Marian or biblical figure (Reyna Elena, Reyna de la Paz, Reyna Banderada), culminating in the queen Reyna Elena holding the cross. A rare fusion of catechesis, fiesta, and community art."
+    },
+    {
+      "name": "Block Rosary",
+      "description": "A small image of Our Lady (often Fátima or Our Lady of the Rosary) is passed from house to house in a neighborhood block, each family hosting her for a night and praying the rosary in their home. Begun in the Philippines in the 1940s through the Family Rosary Crusade of Fr. Patrick Peyton, it has bound Filipino streets and barangays in prayer for over 80 years."
+    },
+    {
+      "name": "Salubong (Easter Sunrise Encounter)",
+      "description": "Before dawn on Easter Sunday, two processions — one bearing the Risen Christ, the other the still-veiled Mater Dolorosa — converge in the town plaza. A child dressed as an angel descends on a wire to lift Mary's mourning veil. Bells ring, fireworks explode, and the church choir sings Regina Caeli — Mary sees her Son risen."
+    },
+    {
+      "name": "Simbang Gabi (Misa de Gallo)",
+      "description": "Nine pre-dawn Masses leading up to Christmas (December 16–24), of strong Marian flavor — the Church accompanying Mary in the last days of her pregnancy. Filipinos believe that completing all nine grants a special petition. After Mass: bibingka, puto bumbong, and a hot tsokolate before sunrise."
+    }
+  ]
+}

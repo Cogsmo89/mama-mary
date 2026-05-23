@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "hail-mary",
+    "title": "Hail Mary",
+    "latin": "Ave Maria",
+    "occasion": ["Daily", "Rosary"],
+    "text": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+    "note": "The first half is woven from the Angel Gabriel's greeting (Lk 1:28) and Elizabeth's words at the Visitation (Lk 1:42). The second half was added in the 14th-15th centuries and finalized by the Council of Trent (1568)."
+  },
+  {
+    "slug": "memorare",
+    "title": "Memorare",
+    "latin": "Memorare",
+    "occasion": ["Urgent need", "Daily", "Confidence in Mary"],
+    "text": "Remember, O most gracious Virgin Mary, that never was it known that anyone who fled to thy protection, implored thy help, or sought thy intercession, was left unaided. Inspired with this confidence, I fly unto thee, O Virgin of virgins, my Mother. To thee do I come, before thee I stand, sinful and sorrowful. O Mother of the Word Incarnate, despise not my petitions, but in thy mercy hear and answer me. Amen.",
+    "note": "Attributed to St. Bernard, popularized by Fr. Claude Bernard (17th c.). St. Mother Teresa would pray nine in succession ('the Flying Novena') for any urgent intention."
+  },
+  {
+    "slug": "salve-regina",
+    "title": "Salve Regina (Hail Holy Queen)",
+    "latin": "Salve, Regina",
+    "occasion": ["Compline", "End of Rosary", "Ordinary Time"],
+    "text": "Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope. To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy toward us, and after this our exile, show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary. Pray for us, O holy Mother of God, that we may be made worthy of the promises of Christ. Amen.",
+    "note": "Composed in the 11th century, traditionally attributed to Hermann the Lame of Reichenau (d. 1054). One of the four 'Marian antiphons' sung at the close of Compline."
+  },
+  {
+    "slug": "magnificat",
+    "title": "The Magnificat",
+    "latin": "Magnificat anima mea Dominum",
+    "occasion": ["Vespers (Evening Prayer)", "Annunciation", "Visitation"],
+    "text": "My soul proclaims the greatness of the Lord; my spirit rejoices in God my Saviour. For he has looked with favour on his lowly servant: from this day all generations will call me blessed. The Almighty has done great things for me, and holy is his Name. He has mercy on those who fear him, in every generation. He has shown the strength of his arm; he has scattered the proud in their conceit. He has cast down the mighty from their thrones, and has lifted up the lowly. He has filled the hungry with good things, and the rich he has sent away empty. He has come to the help of his servant Israel, for he has remembered his promise of mercy, the promise he made to our fathers, to Abraham and his children for ever. Amen.",
+    "note": "Mary's song at the Visitation (Lk 1:46–55), prayed daily by the Church at Vespers since at least the 6th century. The boldest revolutionary canticle in scripture: the proud cast down, the lowly raised."
+  },
+  {
+    "slug": "sub-tuum",
+    "title": "Sub Tuum Praesidium (Beneath Thy Compassion)",
+    "latin": "Sub tuum praesidium",
+    "occasion": ["Times of trial", "Persecution", "Anciently the most ancient Marian prayer"],
+    "text": "We fly to thy patronage, O holy Mother of God; despise not our petitions in our necessities, but deliver us always from all dangers, O glorious and blessed Virgin. Amen.",
+    "note": "The oldest known prayer to Our Lady, found on a Greek papyrus (Rylands 470) dated to about AD 250 — older than the title Theotokos was officially defined at Ephesus in 431."
+  },
+  {
+    "slug": "litany-of-loreto",
+    "title": "Litany of Loreto",
+    "latin": "Litaniae Lauretanae",
+    "occasion": ["May (Marian month)", "Rosary", "Marian feasts"],
+    "text": "Lord, have mercy. Christ, have mercy. Lord, have mercy. Christ, hear us. Christ, graciously hear us.\nGod the Father of Heaven, have mercy on us.\nGod the Son, Redeemer of the world, have mercy on us.\nGod the Holy Spirit, have mercy on us.\nHoly Trinity, one God, have mercy on us.\n\nHoly Mary, pray for us.\nHoly Mother of God, pray for us.\nHoly Virgin of virgins, pray for us.\nMother of Christ, pray for us.\nMother of the Church, pray for us.\nMother of mercy, pray for us.\nMother of divine grace, pray for us.\nMother of hope, pray for us.\nMother most pure, pray for us.\nMother most chaste, pray for us.\nMother inviolate, pray for us.\nMother undefiled, pray for us.\nMother most amiable, pray for us.\nMother most admirable, pray for us.\nMother of good counsel, pray for us.\nMother of our Creator, pray for us.\nMother of our Saviour, pray for us.\nVirgin most prudent, pray for us.\nVirgin most venerable, pray for us.\nVirgin most renowned, pray for us.\nVirgin most powerful, pray for us.\nVirgin most merciful, pray for us.\nVirgin most faithful, pray for us.\nMirror of justice, pray for us.\nSeat of wisdom, pray for us.\nCause of our joy, pray for us.\nSpiritual vessel, pray for us.\nVessel of honour, pray for us.\nSingular vessel of devotion, pray for us.\nMystical rose, pray for us.\nTower of David, pray for us.\nTower of ivory, pray for us.\nHouse of gold, pray for us.\nArk of the covenant, pray for us.\nGate of heaven, pray for us.\nMorning star, pray for us.\nHealth of the sick, pray for us.\nRefuge of sinners, pray for us.\nSolace of migrants, pray for us.\nComforter of the afflicted, pray for us.\nHelp of Christians, pray for us.\nQueen of angels, pray for us.\nQueen of patriarchs, pray for us.\nQueen of prophets, pray for us.\nQueen of apostles, pray for us.\nQueen of martyrs, pray for us.\nQueen of confessors, pray for us.\nQueen of virgins, pray for us.\nQueen of all saints, pray for us.\nQueen conceived without original sin, pray for us.\nQueen assumed into heaven, pray for us.\nQueen of the most holy Rosary, pray for us.\nQueen of families, pray for us.\nQueen of peace, pray for us.\n\nLamb of God, who takest away the sins of the world, spare us, O Lord.\nLamb of God, who takest away the sins of the world, graciously hear us, O Lord.\nLamb of God, who takest away the sins of the world, have mercy on us.\n\nV. Pray for us, O holy Mother of God,\nR. That we may be made worthy of the promises of Christ.",
+    "note": "Approved by Pope Sixtus V in 1587, named for the Holy House of Loreto where it was sung. Pope Francis added 'Mother of mercy,' 'Mother of hope,' and 'Solace of migrants' (2020)."
+  },
+  {
+    "slug": "angelus",
+    "title": "The Angelus",
+    "latin": "Angelus Domini",
+    "occasion": ["6 AM, Noon, 6 PM", "Outside of Eastertide"],
+    "text": "V. The Angel of the Lord declared unto Mary,\nR. And she conceived of the Holy Spirit.\nHail Mary, full of grace, the Lord is with thee...\n\nV. Behold the handmaid of the Lord,\nR. Be it done unto me according to thy word.\nHail Mary...\n\nV. And the Word was made flesh,\nR. And dwelt among us.\nHail Mary...\n\nV. Pray for us, O holy Mother of God,\nR. That we may be made worthy of the promises of Christ.\n\nLet us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts: that we, to whom the Incarnation of Christ thy Son was made known by the message of an Angel, may by his Passion and Cross be brought to the glory of his Resurrection. Through the same Christ our Lord. Amen.",
+    "note": "Tolled three times daily by the parish bell since the 14th century. Established by St. Bonaventure (1269) and Pope Calixtus III (1456)."
+  },
+  {
+    "slug": "regina-caeli",
+    "title": "Regina Caeli (Queen of Heaven)",
+    "latin": "Regina caeli, laetare",
+    "occasion": ["Eastertide (replaces the Angelus from Easter Sunday to Pentecost)"],
+    "text": "V. Queen of Heaven, rejoice, alleluia.\nR. For He whom thou didst merit to bear, alleluia.\nV. Has risen, as he said, alleluia.\nR. Pray for us to God, alleluia.\nV. Rejoice and be glad, O Virgin Mary, alleluia.\nR. For the Lord is truly risen, alleluia.\n\nLet us pray. O God, who through the resurrection of thy Son, our Lord Jesus Christ, didst vouchsafe to give joy to the world; grant, we beseech thee, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen.",
+    "note": "From the 12th century. Sung standing throughout the Easter season."
+  },
+  {
+    "slug": "three-hail-marys",
+    "title": "The Three Hail Marys",
+    "latin": "Tres Ave Maria",
+    "occasion": ["Morning and evening", "Purity", "Final perseverance"],
+    "text": "Hail Mary, full of grace, the Lord is with thee... (×3)\n\n1. In honor of the Power of God the Father — Hail Mary...\n2. In honor of the Wisdom of God the Son — Hail Mary...\n3. In honor of the Love of God the Holy Spirit — Hail Mary...\n\nO my Mother, preserve me this day (this night) from mortal sin.",
+    "note": "Taught by Our Lady to St. Mechtilde of Helfta (13th c.) and propagated by St. Anthony of Padua, St. Alphonsus Liguori, and St. Leonard of Port Maurice."
+  },
+  {
+    "slug": "consecration-de-montfort",
+    "title": "Act of Consecration to Jesus through Mary",
+    "latin": "Consecratio Sancti Ludovici de Montfort",
+    "occasion": ["End of 33-day preparation on a Marian feast", "Annual renewal"],
+    "text": "I, [Name], a faithless sinner, renew and ratify today, in thy hands, O Immaculate Mother, the vows of my Baptism. I renounce forever Satan, his pomps and works, and I give myself entirely to Jesus Christ, the Incarnate Wisdom, to carry my cross after Him all the days of my life, and to be more faithful to Him than I have ever been before.\n\nIn the presence of all the heavenly court, I choose thee this day, for my Mother and Mistress. I deliver and consecrate to thee, as thy slave, my body and soul, my goods, both interior and exterior, and even the value of all my good actions, past, present, and future; leaving to thee the entire and full right of disposing of me, and all that belongs to me, without exception, according to thy good pleasure, for the greater glory of God, in time and in eternity. Amen.",
+    "note": "St. Louis-Marie Grignion de Montfort (d. 1716). St. John Paul II's papal motto Totus Tuus comes from this consecration."
+  },
+  {
+    "slug": "fatima-prayer",
+    "title": "Fatima Decade Prayer",
+    "latin": "Domine Iesu",
+    "occasion": ["After each decade of the Rosary"],
+    "text": "O my Jesus, forgive us our sins, save us from the fires of hell. Lead all souls to Heaven, especially those in most need of thy mercy.",
+    "note": "Taught by Our Lady to the three children of Fátima on July 13, 1917. Prayed at the end of each decade of the Rosary."
+  },
+  {
+    "slug": "act-of-contrition-marian",
+    "title": "Marian Act of Reparation",
+    "latin": "",
+    "occasion": ["First Saturdays", "Reparation"],
+    "text": "O Most Holy Virgin, and our Mother, we listen with grief to the complaints of thy Immaculate Heart surrounded by the thorns placed therein at every moment by the blasphemies and ingratitude of ungrateful humanity. Moved by the ardent desire of loving thee as our Mother and of promoting a true devotion to thy Immaculate Heart, we prostrate ourselves at thy feet to prove the sorrow we feel for the grief that men cause thee, and to atone by our prayers and sacrifices for the offenses with which they return thy love. Obtain for us and for them the pardon of so many sins. May the heroic and prompt return of souls bring thee comfort, foreshadow the coming of the Reign of the Sacred Heart of Jesus on earth, and guarantee, with the love of thy Son, the love of all generations and all ages. Amen.",
+    "note": "Composed for the First Saturdays devotion entrusted by Our Lady to Sr. Lúcia at Pontevedra in 1925."
+  }
+]
